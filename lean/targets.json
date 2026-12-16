@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-075918-7CFA-RecognizingPolygonVisibilityWithGivenBoundary",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d353b064ac31a9a2d5b893fe58d5d4d64035a5be24c84e8fd89b849d8c337b90",
+      "source": {
+        "revision": "fc1d3c0d0903212344fd5281f076a19183916363",
+        "path": "README.md",
+        "sha256": "b3ecfa31e1606d9cf6fcb31c79579cf8bfccd3f277e5e8dac66cb81cc69676c2",
+        "authors": [
+          "Joseph S. B. Mitchell",
+          "Joseph O’Rourke"
+        ],
+        "locator": "Problem 17, Statement, simple polygons",
+        "prior_credit": "Joseph S. B. Mitchell and Joseph O’Rourke give this wording in Problem 17 of Computational Geometry Column 42. They collected previously published problems. TOPP tentatively attributes the question to ElGindy. Its original proposer and proposal year remain unverified."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a deterministic polynomial time algorithm deciding whether a given simple graph $G$ with specified Hamiltonian cycle $C$ is the vertex visibility graph of a simple polygon with boundary order $C$? Two vertices must be adjacent in $G$ exactly when their entire closed segment lies in the closed polygon.",
+          "title": "Recognizing polygon visibility graphs with a prescribed boundary cycle",
+          "value": "Can one efficiently recognize every visibility relation compatible with a fixed boundary order?"
+        },
+        "zh": {
+          "statement": "给定简单图 $G$ 及其指定的哈密顿回路 $C$，能否用确定性多项式时间算法判定是否存在边界顺序为 $C$ 的简单多边形，使得 $G$ 恰为其顶点可见图？两个顶点在 $G$ 中相邻当且仅当连接它们的闭线段全部位于闭多边形内。",
+          "title": "指定边界回路的多边形可见图识别",
+          "value": "给定边界顺序，能否高效判定全部可见关系能否同时实现？"
+        }
+      }
+    }
+  }
 }
