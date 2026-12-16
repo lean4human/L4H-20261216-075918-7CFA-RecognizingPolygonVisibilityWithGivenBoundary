@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "graph",
+      "conclusion": "Column 42 problem seventeen and survey problem thirty prescribe a cycle. Relabeling in this order preserves every edge test. The wall and bounded complementary component implement closed visibility. The result on joint internal and external visibility uses extra input and does not settle this question.",
+      "definitions": "A symmetric matrix with no loops describes the supplied simple graph.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "The algorithm is fixed before every valid graph and prescribed order.",
+      "scope_and_credit": "Joseph S. B. Mitchell and Joseph O’Rourke give this wording in Problem 17 of Computational Geometry Column 42. They collected previously published problems. TOPP tentatively attributes the question to ElGindy. Its original proposer and proposal year remain unverified.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "boundary",
+      "conclusion": "Column 42 problem seventeen and survey problem thirty prescribe a cycle. Relabeling in this order preserves every edge test. The wall and bounded complementary component implement closed visibility. The result on joint internal and external visibility uses extra input and does not settle this question.",
+      "definitions": "Successor modulo the vertex count includes the closing edge.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "The algorithm is fixed before every valid graph and prescribed order.",
+      "scope_and_credit": "Joseph S. B. Mitchell and Joseph O’Rourke give this wording in Problem 17 of Computational Geometry Column 42. They collected previously published problems. TOPP tentatively attributes the question to ElGindy. Its original proposer and proposal year remain unverified.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "polygon",
+      "conclusion": "Column 42 problem seventeen and survey problem thirty prescribe a cycle. Relabeling in this order preserves every edge test. The wall and bounded complementary component implement closed visibility. The result on joint internal and external visibility uses extra input and does not settle this question.",
+      "definitions": "Intersection restrictions on the closed segments enforce a simple boundary.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "The algorithm is fixed before every valid graph and prescribed order.",
+      "scope_and_credit": "Joseph S. B. Mitchell and Joseph O’Rourke give this wording in Problem 17 of Computational Geometry Column 42. They collected previously published problems. TOPP tentatively attributes the question to ElGindy. Its original proposer and proposal year remain unverified.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "time",
+      "conclusion": "Column 42 problem seventeen and survey problem thirty prescribe a cycle. Relabeling in this order preserves every edge test. The wall and bounded complementary component implement closed visibility. The result on joint internal and external visibility uses extra input and does not settle this question.",
+      "definitions": "The fixed machine reads the flattened adjacency matrix in polynomial time.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "The algorithm is fixed before every valid graph and prescribed order.",
+      "scope_and_credit": "Joseph S. B. Mitchell and Joseph O’Rourke give this wording in Problem 17 of Computational Geometry Column 42. They collected previously published problems. TOPP tentatively attributes the question to ElGindy. Its original proposer and proposal year remain unverified.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1813902f506d0bfc056bc026f4c695337056dc8b32cf1279a74c4c0c769925a2",
+  "repository": "lean4human/L4H-20261216-075918-7CFA-RecognizingPolygonVisibilityWithGivenBoundary",
+  "reviewer_operation": "site-review-GeDRWVfvpu1aafk1WQTQRR08U57gkNk_5Vc7D4GktmA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Column 42 problem seventeen and survey problem thirty prescribe a cycle. Relabeling in this order preserves every edge test. The wall and bounded complementary component implement closed visibility. The result on joint internal and external visibility uses extra input and does not settle this question.",
+  "source_digest": "b3ecfa31e1606d9cf6fcb31c79579cf8bfccd3f277e5e8dac66cb81cc69676c2",
+  "target_id": "proposition"
+}
