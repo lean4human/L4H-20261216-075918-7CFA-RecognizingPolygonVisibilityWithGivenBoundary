@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "d353b064ac31a9a2d5b893fe58d5d4d64035a5be24c84e8fd89b849d8c337b90",
-      "source": {
-        "revision": "fc1d3c0d0903212344fd5281f076a19183916363",
-        "path": "README.md",
-        "sha256": "b3ecfa31e1606d9cf6fcb31c79579cf8bfccd3f277e5e8dac66cb81cc69676c2",
-        "authors": [
-          "Joseph S. B. Mitchell",
-          "Joseph O’Rourke"
-        ],
-        "locator": "Problem 17, Statement, simple polygons",
-        "prior_credit": "Joseph S. B. Mitchell and Joseph O’Rourke give this wording in Problem 17 of Computational Geometry Column 42. They collected previously published problems. TOPP tentatively attributes the question to ElGindy. Its original proposer and proposal year remain unverified."
-      },
       "reading": {
         "en": {
           "statement": "Is there a deterministic polynomial time algorithm deciding whether a given simple graph $G$ with specified Hamiltonian cycle $C$ is the vertex visibility graph of a simple polygon with boundary order $C$? Two vertices must be adjacent in $G$ exactly when their entire closed segment lies in the closed polygon.",
@@ -36,7 +23,44 @@
           "title": "指定边界回路的多边形可见图识别",
           "value": "给定边界顺序，能否高效判定全部可见关系能否同时实现？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The minimum size is three. Intersections at common endpoints are allowed. A diagonal lying partly on the boundary remains visible.",
+        "correspondence": {
+          "conclusion": "One polynomial time Boolean decision procedure must agree with existence of coordinates for every admissible input.",
+          "correspondence": "The matrix word has square length, so its size can be recovered. Relabeling along the supplied cycle takes polynomial time. The two components off the Jordan curve are distinguished by boundedness in the coordinate box. Closed segments are tested point by point, and the biconditional also tests nonedges.",
+          "definitions": "Successors wrap modulo the vertex count. Each edge is a closed straight segment. The intersection test and injectivity make the boundary a simple closed curve.",
+          "hypotheses": "The order is part of the input. Relabel along it before writing out the adjacency matrix.",
+          "reviewer": "site-review-GeDRWVfvpu1aafk1WQTQRR08U57gkNk_5Vc7D4GktmA",
+          "scope": "Only internal vertex visibility is supplied. The next point separately records the question of polynomial certificate verification.",
+          "source_statement": "Is there a deterministic polynomial time algorithm deciding whether a given simple graph $G$ with specified Hamiltonian cycle $C$ is the vertex visibility graph of a simple polygon with boundary order $C$? Two vertices must be adjacent in $G$ exactly when their entire closed segment lies in the closed polygon."
+        },
+        "dependencies": "Real coordinates, connected components and finite alphabet polynomial time machines.",
+        "domains": "Finite simple undirected graphs with a specified cyclic ordering forming a Hamiltonian cycle.",
+        "evidence": {
+          "audit_sha256": "29ea07995cfc6065406494fb0d38e45ff8ef498b208da64cefb8029cf0725b15",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1813902f506d0bfc056bc026f4c695337056dc8b32cf1279a74c4c0c769925a2"
+        },
+        "nonvacuity": "A triangle realizes the complete graph on three vertices.",
+        "preparer": "site-publication-fc1d3c0d0903212344fd5281f076a19183916363",
+        "reviewer": "site-review-GeDRWVfvpu1aafk1WQTQRR08U57gkNk_5Vc7D4GktmA",
+        "source_sha256": "b3ecfa31e1606d9cf6fcb31c79579cf8bfccd3f277e5e8dac66cb81cc69676c2",
+        "target_digest": "d353b064ac31a9a2d5b893fe58d5d4d64035a5be24c84e8fd89b849d8c337b90"
+      },
+      "source": {
+        "authors": [
+          "Joseph S. B. Mitchell",
+          "Joseph O’Rourke"
+        ],
+        "locator": "Problem 17, Statement, simple polygons",
+        "path": "README.md",
+        "prior_credit": "Joseph S. B. Mitchell and Joseph O’Rourke give this wording in Problem 17 of Computational Geometry Column 42. They collected previously published problems. TOPP tentatively attributes the question to ElGindy. Its original proposer and proposal year remain unverified.",
+        "revision": "fc1d3c0d0903212344fd5281f076a19183916363",
+        "sha256": "b3ecfa31e1606d9cf6fcb31c79579cf8bfccd3f277e5e8dac66cb81cc69676c2"
+      },
+      "state": "ready",
+      "target_digest": "d353b064ac31a9a2d5b893fe58d5d4d64035a5be24c84e8fd89b849d8c337b90"
     }
   }
 }
