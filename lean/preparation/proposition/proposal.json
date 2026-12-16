@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "visibility graph $G$",
+      "id": "graph",
+      "lean_fragment": "g i j = true ↔ ∀ z ∈ arc i j, inside17 wall z",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Hamiltonian circuit $C$",
+      "id": "boundary",
+      "lean_fragment": "∀ i, g i (next17 i) = true",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "simple polygon",
+      "id": "polygon",
+      "lean_fragment": "Function.Injective p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "polynomial time",
+      "id": "time",
+      "lean_fragment": "Turing.TM2ComputableInPolyTime encode17",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-fc1d3c0d0903212344fd5281f076a19183916363",
+  "reading": {
+    "en": {
+      "contribution": "Can one efficiently recognize every visibility relation compatible with a fixed boundary order?",
+      "credit": "Joseph S. B. Mitchell and Joseph O’Rourke give this wording in Problem 17 of Computational Geometry Column 42. They collected previously published problems. TOPP tentatively attributes the question to ElGindy. Its original proposer and proposal year remain unverified.",
+      "motivation": "Knowing the cyclic order removes the choice of boundary edges. One must still realize every edge and nonedge simultaneously.",
+      "statement": "Is there a deterministic polynomial time algorithm deciding whether a given simple graph $G$ with specified Hamiltonian cycle $C$ is the vertex visibility graph of a simple polygon with boundary order $C$? Two vertices must be adjacent in $G$ exactly when their entire closed segment lies in the closed polygon.",
+      "title": "Recognizing polygon visibility graphs with a prescribed boundary cycle"
+    },
+    "zh": {
+      "contribution": "给定边界顺序，能否高效判定全部可见关系能否同时实现？",
+      "credit": "Joseph S. B. Mitchell 和 Joseph O’Rourke 在《计算几何专栏》第 42 期第 17 题中给出了这一表述。两位作者汇集的是此前已发表的问题。TOPP 在 ElGindy 姓名后标有问号，最初提出者和提出年份仍未确认。",
+      "motivation": "已知循环顺序就能确定边界边，仍须在同一个图形中实现全部边和非边。",
+      "statement": "给定简单图 $G$ 及其指定的哈密顿回路 $C$，能否用确定性多项式时间算法判定是否存在边界顺序为 $C$ 的简单多边形，使得 $G$ 恰为其顶点可见图？两个顶点在 $G$ 中相邻当且仅当连接它们的闭线段全部位于闭多边形内。",
+      "title": "指定边界回路的多边形可见图识别"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-075918-7CFA-RecognizingPolygonVisibilityWithGivenBoundary",
+  "review_scope": {
+    "boundary_cases": "The minimum size is three. Intersections at common endpoints are allowed. A diagonal lying partly on the boundary remains visible.",
+    "correspondence": {
+      "conclusion": "One polynomial time Boolean decision procedure must agree with existence of coordinates for every admissible input.",
+      "correspondence": "The matrix word has square length, so its size can be recovered. Relabeling along the supplied cycle takes polynomial time. The two components off the Jordan curve are distinguished by boundedness in the coordinate box. Closed segments are tested point by point, and the biconditional also tests nonedges.",
+      "definitions": "Successors wrap modulo the vertex count. Each edge is a closed straight segment. The intersection test and injectivity make the boundary a simple closed curve.",
+      "hypotheses": "The order is part of the input. Relabel along it before writing out the adjacency matrix.",
+      "reviewer": "site-review-GeDRWVfvpu1aafk1WQTQRR08U57gkNk_5Vc7D4GktmA",
+      "scope": "Only internal vertex visibility is supplied. The next point separately records the question of polynomial certificate verification.",
+      "source_statement": "Is there a deterministic polynomial time algorithm deciding whether a given simple graph $G$ with specified Hamiltonian cycle $C$ is the vertex visibility graph of a simple polygon with boundary order $C$? Two vertices must be adjacent in $G$ exactly when their entire closed segment lies in the closed polygon."
+    },
+    "dependencies": "Real coordinates, connected components and finite alphabet polynomial time machines.",
+    "domains": "Finite simple undirected graphs with a specified cyclic ordering forming a Hamiltonian cycle.",
+    "nonvacuity": "A triangle realizes the complete graph on three vertices.",
+    "preparer": "site-publication-fc1d3c0d0903212344fd5281f076a19183916363",
+    "reviewer": "site-review-GeDRWVfvpu1aafk1WQTQRR08U57gkNk_5Vc7D4GktmA",
+    "source_sha256": "b3ecfa31e1606d9cf6fcb31c79579cf8bfccd3f277e5e8dac66cb81cc69676c2",
+    "target_digest": "d353b064ac31a9a2d5b893fe58d5d4d64035a5be24c84e8fd89b849d8c337b90"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Joseph S. B. Mitchell",
+      "Joseph O’Rourke"
+    ],
+    "locator": "Problem 17, Statement, simple polygons",
+    "path": "README.md",
+    "prior_credit": "Joseph S. B. Mitchell and Joseph O’Rourke give this wording in Problem 17 of Computational Geometry Column 42. They collected previously published problems. TOPP tentatively attributes the question to ElGindy. Its original proposer and proposal year remain unverified.",
+    "revision": "fc1d3c0d0903212344fd5281f076a19183916363",
+    "sha256": "b3ecfa31e1606d9cf6fcb31c79579cf8bfccd3f277e5e8dac66cb81cc69676c2"
+  },
+  "source_digest": "b3ecfa31e1606d9cf6fcb31c79579cf8bfccd3f277e5e8dac66cb81cc69676c2",
+  "sources": {
+    "README.md": {
+      "sha256": "b3ecfa31e1606d9cf6fcb31c79579cf8bfccd3f277e5e8dac66cb81cc69676c2"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Computability.TuringMachine.Computable\nimport Mathlib.Topology.Instances.Real.Lemmas\nimport Mathlib.Topology.Connected.Basic\n\nabbrev Pt17 := ℝ × ℝ\nabbrev Curve17 := ℝ → Pt17\nabbrev Graph17 (n : ℕ) := Fin n → Fin n → Bool\nabbrev Input17 := (n : ℕ) × Graph17 n\n\ndef encode17 (x : Input17) : List Bool :=\n  (List.ofFn fun i => List.ofFn (x.2 i)).flatten\n\ndef next17 {n : ℕ} (i : Fin n) : Fin n :=\n  ⟨(i.val + 1) % n, Nat.mod_lt _ (Nat.lt_of_le_of_lt (Nat.zero_le _) i.isLt)⟩\n\ndef inputOK17 {n : ℕ} (g : Graph17 n) : Prop :=\n  3 ≤ n ∧ (∀ i j, g i j = g j i) ∧ (∀ i, g i i = false) ∧\n  ∀ i, g i (next17 i) = true\n\ndef inside17 (wall : Set Pt17) (z : Pt17) : Prop :=\n  z ∈ wall ∨ ∃ r : ℝ, ∀ w ∈ connectedComponentIn wallᶜ z,\n    |w.1| ≤ r ∧ |w.2| ≤ r\n\ndef realizes17 {n : ℕ} (g : Graph17 n) (p : Fin n → Pt17)\n    (arc : Fin n → Fin n → Set Pt17) : Prop :=\n  let e := fun i => arc i (next17 i)\n  let wall := {z | ∃ i, z ∈ e i}\n  Function.Injective p ∧\n  (∀ i j, i ≠ j → ∀ z, z ∈ e i → z ∈ e j →\n    (next17 i = j ∧ z = p j) ∨ (next17 j = i ∧ z = p i)) ∧\n  ∀ i j, i ≠ j → (g i j = true ↔ ∀ z ∈ arc i j, inside17 wall z)\n\ndef seg17 (a b : Pt17) : Set Pt17 :=\n  {z | ∃ t : ℝ, 0 ≤ t ∧ t ≤ 1 ∧\n    z = ((1-t)*a.1 + t*b.1, (1-t)*a.2 + t*b.2)}\n\ndef polygon17 {n : ℕ} (g : Graph17 n) : Prop :=\n  ∃ p : Fin n → Pt17, realizes17 g p (fun i j => seg17 (p i) (p j))\n\ndef wishpool_target_prop : Prop :=\n  ∃ decideGraph : Input17 → Bool,\n    Nonempty (Turing.TM2ComputableInPolyTime encode17 (fun b : Bool => [b]) decideGraph) ∧\n    ∀ x : Input17, inputOK17 x.2 → (decideGraph x = true ↔ polygon17 x.2)",
+    "state": "preparing",
+    "target_digest": "d353b064ac31a9a2d5b893fe58d5d4d64035a5be24c84e8fd89b849d8c337b90"
+  },
+  "target_id": "proposition"
+}
